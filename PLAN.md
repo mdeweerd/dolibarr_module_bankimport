@@ -37,6 +37,11 @@
       Acceptance: one process per file, everything touched restored in
       tearDown, no assertion on hardcoded rowids of the reference
       dataset.
+      Done (first file, this commit): BankImportTabsTest.php, the tab
+      URL guard of the canonical module name (the llx_const TABS
+      constants and the dol_buildpath resolution into
+      htdocs/custom/bankimport); the activation replay test stays
+      open.
 
 ## Phase 2 - Port backlog
 
